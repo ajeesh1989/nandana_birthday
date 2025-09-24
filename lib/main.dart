@@ -251,8 +251,8 @@ class _CardPageState extends State<CardPage> with TickerProviderStateMixin {
               borderRadius: BorderRadius.circular(20),
               child: Image.asset(
                 "images/chinnu.jpg",
-                width: 350,
-                height: 525,
+                width: 400, // was 350
+                height: 600, // was 525
                 fit: BoxFit.cover,
               ),
             ),
